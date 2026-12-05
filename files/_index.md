@@ -346,6 +346,7 @@ Alysha's favorite ads ever, tagged `_tag=favorite`. Each has a same-name `.md` w
 | `b=hydrant_s=evergreen_vf=post-it_ot=none.jpeg` | evergreen | hydrant | - | post-it | none | - |
 | `b=hydrant_s=evergreen_vf=unexpected-text-placement_ot=none.jpg` | evergreen | hydrant | - | unexpected-text-placement | none | - |
 | `b=ilia-beauty_s=evergreen_vf=behind-the-scenes_ot=none.mp4` | evergreen | ilia-beauty | - | behind-the-scenes | none | - |
+| `b=ilia-beauty_s=evergreen_vf=greenscreen_ot=none.mp4` | evergreen | ilia-beauty | - | greenscreen | none | - |
 | `b=infinity-hoop_s=evergreen_vf=us-vs-them_ot=amount-off_ot=free-gift.jpeg` | evergreen | infinity-hoop | - | us-vs-them | amount-off, free-gift | - |
 | `b=instant-hydration_s=evergreen_vf=letter_ot=none.jpeg` | evergreen | instant-hydration | - | letter | none | - |
 | `b=instant-hydration_s=evergreen_vf=skit_ot=none.mp4` | evergreen | instant-hydration | - | skit | none | - |
